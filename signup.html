@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #C4D8CE;;
+        }
+        div{
+            height: 500px;
+            width: 400px;
+            border: 2px solid red;
+            display: flex;
+            flex-direction: column;
+            justify-content: start;
+            gap: 30px;
+            align-items: center;
+            padding: 30px;
+            border: 2px solid #065E2E;
+            border-radius: 10px;
+            box-shadow: rgba(0, 0, 0, 0.56) 0px 22px 70px 4px;
+        }
+        div:hover{
+            background-color: rgb(250, 249, 249);
+        }
+        div:hover input {
+            border: 2px solid wheat;
+        }
+        div:hover  #createAccount {
+            border: 2px solid wheat;
+        }
+        #logo{
+            height: 80px; width: 80px;
+        }
+        div:hover #logo{
+             border: 2px solid wheat; border-radius: 50%;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+        input{
+            font-size: 15px;
+            height: 30px;
+            width: 300px;
+            padding: 10px;
+            border: 2px solid #065E2E;
+        }
+        #createAccount{
+            margin-top: 15px;
+            background-color: white;
+            padding: 10px;
+            font-size: 15px;
+            border-radius: 20px;
+            border: none;
+            border: 2px solid #065E2E;
+        }
+        #createAccount:hover{
+            background-color: #065E2E;
+            color: wheat;
+            transition: all 0.5s;
+        }
+        div:hover {
+            background-color: #065E2E;
+            
+            color: wheat;
+            border: 2px solid wheat;
+            transition-duration: 0.8s;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <img src="./assets/teapost.png" alt="" id="logo">
+        <h2>Create An Account</h2>
+        <form action="" id="form">
+            <input type="text" name="" id="name"  placeholder="Enter Your Name">
+            <input type="email" name="" id="email" placeholder="Enter Your Email">
+            <input type="password" name="" id="password"  placeholder="Enter The Password">
+            <button id="createAccount" type="submit">Create Account</button>
+        </form>
+        <p>Already Have An Account? <a href="./login.html" id="loginLink"> Login</a></p>
+
+    </div>
+    <!-- <script src="./login.js"></script> -->
+    <script src="./signup.js"></script>
+    
+
+</body>
+</html>

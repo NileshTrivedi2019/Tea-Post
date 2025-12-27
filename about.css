@@ -1,0 +1,55 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #EAEFED;
+}
+.aboutus{
+    height: 450px;
+    width: 400px;
+    border: 2px solid #065E2E;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+.logo{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+.logo>img{
+    height: 100px;
+    width: 100px;
+    
+}
+.logo>p{
+    font-size: 20px;
+    color: #065E2E;
+}
+h1{
+    /* background-color: yellow; */
+    font-family: "Edu NSW ACT Cursive", cursive;
+    font-optical-sizing: auto;
+    font-weight: 500;  
+    color: #065E2E;
+}
+.aboutus>p{
+    text-align: justify;
+    font-size: 17px;
+    line-height: 22px;
+    color: #065E2E;
+}

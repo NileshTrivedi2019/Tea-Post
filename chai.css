@@ -1,0 +1,213 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+    background-color: #C4D8CE;
+}
+
+header {
+    height: 90px;
+    width: 80%;
+    background-color: #065e2e;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 30px;
+    border-radius: 40px;
+    position: sticky;
+    top: 0%;
+    z-index: 1000;
+
+}
+
+header::before,
+header::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    background-color: #065e2e;
+    height: 45px;
+    top: -45px;
+}
+
+header::before {
+    position: absolute;
+
+    left: 100px;
+    /* Adjust spacing from header edge */
+}
+
+header::after {
+    right: 100px;
+    /* Adjust spacing from header edge */
+}
+
+#logo{
+    height: 50px;
+    width: 50px;
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#logo a{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#logo img {
+    margin-left: -105px;
+    height: 80px;
+    width: 80px;
+    /* background-color: red; */
+}
+#username{
+    font-size: 20px;
+    color: wheat;
+}
+
+.cart {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    color: wheat;
+}
+
+.cart>a {
+    font-size: 20px;
+    color: wheat;
+    margin-left: 5px;
+    text-decoration: none;
+}
+
+#cartCount {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+header>h1 {
+
+    letter-spacing: 1px;
+    color: wheat;
+    font-size: 20px;
+}
+
+#home {
+    color: wheat;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+#container {
+
+    /* display: flex; */
+
+    /* background-color: yellow; */
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 50px;
+    column-gap: 100px;
+    row-gap: 50px;
+    /* position: relative; */
+
+
+}
+
+.chai-container {
+    width: 250px;
+    /* background-color: red; */
+    position: relative;
+}
+
+.chai-container span {
+    background-color: #01863d;
+    position: absolute;
+    left: 5px;
+    top: 5px;
+    padding: 5px;
+    color: wheat;
+    border: 2px solid wheat;
+    border-radius: 50px;
+
+
+}
+
+.chai-price {
+    color: wheat;
+    font-size: 15px;
+}
+
+.chai-container img {
+
+    border-radius: 10px;
+    /* background-color: red; */
+    width: 110%;
+    height: 250px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+    border: 2px solid wheat;
+}
+
+.priceAndCart {
+    width: 105%;
+    background-color: #01863D;
+    border: 2px solid wheat;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: absolute;
+    padding: 5px;
+    top: 80%;
+    left: 2%;
+    border: 2px solid rgb(244, 215, 163);
+}
+
+main {
+    /* background-color: yellow; */
+    height: 100vh;
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: -20px;
+
+}
+
+h1 {
+    /* background-color: red; */
+    display: flex;
+    justify-content: center;
+}
+
+.addtocart {
+    /* color: wheat; */
+    width: 40%;
+    border: none;
+    color: green;
+    background-color: whitesmoke;
+    padding: 5px;
+    border-radius: 10px;
+    border: 2px solid wheat;
+}
+
+.addtocart:hover {
+    background-color: #065E2E;
+    color: wheat;
+    cursor: pointer;
+    transition-duration: 500ms;
+}
